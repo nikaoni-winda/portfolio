@@ -1,158 +1,335 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nikaoni Haswinda Aningtyasgulo - Portfolio</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <script src="https://cdn.tailwindcss.com"></script>
 
     <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Outfit', 'sans-serif'],
-                    },
-                    colors: {
-                        'page-bg': '#111111',
-                        'card-base': '#FFF5F5',     
-                        'block-light': '#FFE4E4',   
-                        'block-accent': '#FFB7B2',  
-                        'text-main': '#1A1A1A',
-                    }
-                }
-            }
-        }
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Outfit", "sans-serif"],
+            },
+            colors: {
+              "page-bg": "#111111",
+              "card-base": "#FFF5F5",
+              "block-light": "#FFE4E4",
+              "block-accent": "#FFB7B2",
+              "text-main": "#1A1A1A",
+            },
+          },
+        },
+      };
     </script>
 
     <style>
-        body {
-            background-color: #FFF5F5;
-            min-height: 100vh;
-        }
+      body {
+        background-color: #fff5f5;
+        min-height: 100vh;
+      }
 
-        .bento-item {
-            border-radius: 1.5rem;
-            transition: transform 0.3s ease;
-        }
+      .bento-item {
+        border-radius: 1.5rem;
+        transition: transform 0.3s ease;
+      }
 
-        .bento-item:hover {
-            transform: translateY(-2px);
-        }
+      .bento-item:hover {
+        transform: translateY(-2px);
+      }
+
+      .pill {
+        border-radius: 999px;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
     </style>
-</head>
+  </head>
 
-<body class="selection:bg-block-accent selection:text-white">
+  <body class="selection:bg-block-accent selection:text-white">
     <main class="w-full max-w-[1400px] mx-auto p-4 md:p-8 lg:p-12">
-        <header class="flex justify-between items-center mb-10">
-            <h1 class="text-2xl font-bold tracking-tight text-text-main uppercase">Nikaoni Haswinda A</h1>
-            <nav class="hidden md:flex gap-8 text-sm font-medium text-text-main/60 uppercase tracking-widest">
-                <a href="projects.html" class="hover:text-text-main transition-colors">Projects</a>
-                <a href="#" class="hover:text-text-main transition-colors">About</a>
-                <a href="#" class="hover:text-text-main transition-colors">Contact</a>
-            </nav>
-            <button class="md:hidden">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                    stroke="currentColor" class="w-8 h-8">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
-                </svg>
-            </button>
-        </header>
+      <header class="flex justify-between items-center mb-10">
+        <h1 class="text-2xl font-bold tracking-tight text-text-main uppercase">
+          Nikaoni Haswinda A
+        </h1>
 
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-auto">
-            <div
-                class="col-span-1 md:col-span-5 bg-block-light bento-item p-8 flex flex-col justify-center min-h-[300px] md:min-h-[400px] relative overflow-hidden group">
-                <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold leading-[1.1] text-text-main">
-                    Full-Stack Developer in Progress <br>
-                    <span class="italic font-light">Growing</span> through <br>
-                    hands-on projects across frontend and backend
-                </h2>
-            </div>
+        <nav
+          class="hidden md:flex gap-8 text-sm font-medium text-text-main/60 uppercase tracking-widest"
+        >
+          <a
+            href="index.html"
+            class="text-text-main border-b border-text-main pb-1"
+          >
+            Home
+          </a>
 
-            <div class="col-span-1 md:col-span-3 bento-item overflow-hidden relative min-h-[300px] md:min-h-[400px]">
-                <img src="assets/profile.jpg"
-                    alt="Portrait" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
-            </div>
+          <a
+            href="projects.html"
+            class="hover:text-text-main transition-colors"
+          >
+            Projects
+          </a>
 
-            <div class="col-span-1 md:col-span-4 row-span-2 bg-block-light/50 bento-item p-8 flex flex-col">
-                <div class="flex justify-between items-center mb-6">
-                    <h3 class="text-xl font-bold">Mini Projects</h3>
-                    <span class="text-xl">↗</span>
-                </div>
+          <a href="about.html" class="hover:text-text-main transition-colors"
+            >About</a
+          >
 
-                <div class="flex-1 flex flex-col gap-4">
-                    <div class="group cursor-pointer">
-                        <div class="h-40 rounded-2xl overflow-hidden mb-3">
-                            <img src="assets/grid.jpg"
-                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                alt="Musea">
-                        </div>
-                        <div class="flex justify-between items-baseline border-b border-black/10 pb-4">
-                            <h4 class="text-lg font-semibold">Check it out!</h4>
-                            <span class="text-sm opacity-50">2025</span>
-                        </div>
-                    </div>
+          <a href="contact.html" class="hover:text-text-main transition-colors"
+            >Contact</a
+          >
+        </nav>
 
-                    <a href="https://mini-project-assignment-two.vercel.app/">
-                        <div
-                        class="flex justify-between items-center py-4 border-b border-black/10 group cursor-pointer hover:pl-2 transition-all">
-                        <h4 class="text-lg font-medium">OPHELÍA</h4>
-                        <span class="opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                        </div>
-                    </a>
-                    <a href="https://miniproject-flame-alpha.vercel.app/">
-                        <div
-                        class="flex justify-between items-center py-4 border-b border-black/10 group cursor-pointer hover:pl-2 transition-all">
-                        <h4 class="text-lg font-medium">DINETFLIX</h4>
-                        <span class="opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                        </div>
-                    </a>
-                    <a href="https://projectdistreaming.vercel.app/">
-                        <div class="flex justify-between items-center py-4 group cursor-pointer hover:pl-2 transition-all">
-                        <h4 class="text-lg font-medium">diStreaming</h4>
-                        <span class="opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                        </div>
-                    </a>
-                    <a href="https://github.com/nikaoni-winda/distreaming-db">
-                        <div class="flex justify-between items-center py-4 group cursor-pointer hover:pl-2 transition-all">
-                        <h4 class="text-lg font-medium">diStreaming Schema</h4>
-                        <span class="opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
+        <button class="md:hidden">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-8 h-8"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 9h16.5m-16.5 6.75h16.5"
+            />
+          </svg>
+        </button>
+      </header>
 
-            <div
-                class="col-span-1 md:col-span-4 bg-block-light/30 bento-item p-8 flex flex-col justify-between min-h-[240px]">
-                <p class="text-sm md:text-base leading-relaxed opacity-80">
-                    Nikaoni Haswinda A is an aspiring full-stack web developer who learns by building real projects.
-                    Focused on creating clean interfaces and understanding how modern web apps work end-to-end, she’s currently developing practical skills across frontend, backend, and database workflows. Based in Indonesia, she’s steadily growing toward becoming a well-rounded developer.
-                </p>
-            </div>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-auto">
+        <div
+          class="col-span-1 md:col-span-5 bg-block-light bento-item p-8 flex flex-col justify-center min-h-[300px] md:min-h-[400px] relative overflow-hidden group"
+        >
+          <p
+            class="pill bg-block-accent/40 text-text-main/80 inline-block mb-4"
+          >
+            Aspiring full-stack web developer
+          </p>
 
-            <div
-                class="col-span-1 md:col-span-4 bg-[#EDBCBE] bento-item p-8 flex flex-col justify-between min-h-[240px] group">
-                <div class="flex justify-between items-start">
-                    <p class="text-sm font-medium opacity-70">Have some questions?</p>
-                    <span
-                        class="text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform duration-300">↗</span>
-                </div>
-                <div>
-                    <h3 class="text-3xl md:text-4xl font-bold mt-4">Contact me</h3>
-                </div>
-                <div class="col-span-1 md:col-span-8 rounded-2xl flex items-center justify-between">
-                    <a href="https://www.instagram.com/windaa.gulo/" class="hover:text-text-main/60"><span class="text-sm font-bold tracking-widest uppercase">Instagram</span></a>
-                    <a href="mailto:nikaoni.winda@gmail.com" class="hover:text-text-main/60"><span class="text-sm font-bold tracking-widest uppercase">Email</span></a>
-                    <a href="https://www.linkedin.com/in/nikaoni-haswinda-aningtyasgulo-a61035386/" class="hover:text-text-main/60"><span class="text-sm font-bold tracking-widest uppercase">LinkedIn</span></a>
-                </div>
-            </div>
+          <h2
+            class="text-2xl md:text-3xl lg:text-4xl font-bold leading-[1.1] text-text-main"
+          >
+            Full-Stack Developer in Progress <br />
+            <span class="italic font-light">Growing</span> through <br />
+            hands-on projects across frontend and backend
+          </h2>
+
+          <p class="mt-4 text-sm md:text-base text-text-main/70 max-w-md">
+            Learning by building. From UI layouts and responsive pages to simple
+            database schemas, this portfolio collects the small projects that
+            shape how I think about the web.
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-4">
+            <a
+              href="projects.html"
+              class="inline-flex items-center justify-center rounded-full bg-text-main text-card-base px-6 py-2 text-xs md:text-sm font-medium tracking-[0.2em] uppercase"
+            >
+              View Projects
+            </a>
+            <a
+              href="#mini-projects"
+              class="text-sm md:text-base text-text-main/70 underline-offset-4 hover:underline"
+            >
+              Explore mini projects
+            </a>
+          </div>
         </div>
+
+        <div
+          class="col-span-1 md:col-span-3 bento-item overflow-hidden relative min-h-[300px] md:min-h-[400px]"
+        >
+          <img
+            src="assets/profile.jpg"
+            alt="Portrait"
+            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+          />
+        </div>
+
+        <div
+          id="mini-projects"
+          class="col-span-1 md:col-span-4 row-span-2 bg-block-light/50 bento-item p-8 flex flex-col"
+        >
+          <div class="flex justify-between items-center mb-2">
+            <div>
+              <h3 class="text-xl font-bold">Mini Projects</h3>
+              <p class="text-xs text-text-main/60 mt-1">
+                Hover a project to preview the landing page.
+              </p>
+            </div>
+            <span class="text-xs md:text-sm text-text-main/60">2025</span>
+          </div>
+
+          <div class="flex-1 flex flex-col gap-4 mt-4">
+            <div class="group cursor-pointer">
+              <div class="h-40 rounded-2xl overflow-hidden mb-3">
+                <img
+                  id="mini-project-preview"
+                  src="assets/grid.jpg"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div
+                class="flex justify-between items-baseline border-b border-black/10 pb-4"
+              >
+                <h4 class="text-lg font-semibold">Check it out!</h4>
+              </div>
+            </div>
+
+            <a
+              href="https://mini-project-assignment-two.vercel.app/"
+              class="mini-project-item"
+              data-image="assets/ophelia.png"
+            >
+              <div
+                class="flex justify-between items-center py-4 border-b border-black/10 group cursor-pointer hover:pl-2 transition-all"
+              >
+                <h4 class="text-lg font-medium">OPHELÍA</h4>
+                <span
+                  class="opacity-0 group-hover:opacity-100 transition-opacity"
+                  >→</span
+                >
+              </div>
+            </a>
+            <a
+              href="https://miniproject-flame-alpha.vercel.app/"
+              class="mini-project-item"
+              data-image="assets/dinetflix.png"
+            >
+              <div
+                class="flex justify-between items-center py-4 border-b border-black/10 group cursor-pointer hover:pl-2 transition-all"
+              >
+                <h4 class="text-lg font-medium">DINETFLIX</h4>
+                <span
+                  class="opacity-0 group-hover:opacity-100 transition-opacity"
+                  >→</span
+                >
+              </div>
+            </a>
+            <a
+              href="https://projectdistreaming.vercel.app/"
+              class="mini-project-item"
+              data-image="assets/distreaming.png"
+            >
+              <div
+                class="flex justify-between items-center py-4 group border-b border-black/10 cursor-pointer hover:pl-2 transition-all"
+              >
+                <h4 class="text-lg font-medium">diStreaming</h4>
+                <span
+                  class="opacity-0 group-hover:opacity-100 transition-opacity"
+                  >→</span
+                >
+              </div>
+            </a>
+            <a href="https://github.com/nikaoni-winda/distreaming-db">
+              <div
+                class="flex justify-between items-center py-4 group border-b border-black/10 cursor-pointer hover:pl-2 transition-all"
+              >
+                <h4 class="text-lg font-medium">diStreaming Schema</h4>
+                <span
+                  class="opacity-0 group-hover:opacity-100 transition-opacity"
+                  >→</span
+                >
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="col-span-1 md:col-span-4 bg-block-light/30 bento-item p-8 flex flex-col justify-between min-h-[240px]"
+        >
+          <div>
+            <p class="pill bg-card-base text-text-main/70 inline-block mb-3">
+              About Me
+            </p>
+            <p class="text-sm md:text-base leading-relaxed opacity-80">
+              I am an aspiring full-stack web developer who
+              learns by building real projects, focus on clean interfaces,
+              readable code, and understanding how modern web apps work.
+            </p>
+          </div>
+          <p class="mt-4 text-xs text-text-main/60">
+            Currently exploring: responsive layouts, simple backend flows, and
+            database fundamentals.
+          </p>
+        </div>
+
+        <div
+          class="col-span-1 md:col-span-4 bg-[#EDBCBE] bento-item p-8 flex flex-col justify-between min-h-[240px] group"
+        >
+          <div class="flex justify-between items-start">
+            <p class="text-sm font-medium opacity-70">Have some questions?</p>
+            <span
+              class="text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform duration-300"
+              >↗</span
+            >
+          </div>
+          <div>
+            <h3 class="text-3xl md:text-4xl font-bold mt-4">Contact me</h3>
+            <p class="text-sm text-text-main/70 mt-2 max-w-sm">
+              Open to feedback, collaboration, and learning opportunities in
+              web development.
+            </p>
+          </div>
+          <div
+            class="col-span-1 md:col-span-8 rounded-2xl flex items-center justify-between"
+          >
+            <a
+              href="https://www.instagram.com/windaa.gulo/"
+              class="hover:text-text-main/60"
+              ><span class="text-sm font-bold tracking-widest uppercase"
+                >Instagram</span
+              ></a
+            >
+            <a
+              href="mailto:nikaoni.winda@gmail.com"
+              class="hover:text-text-main/60"
+              ><span class="text-sm font-bold tracking-widest uppercase"
+                >Email</span
+              ></a
+            >
+            <a
+              href="https://www.linkedin.com/in/nikaoni-haswinda-aningtyasgulo-a61035386/"
+              class="hover:text-text-main/60"
+              ><span class="text-sm font-bold tracking-widest uppercase"
+                >LinkedIn</span
+              ></a
+            >
+          </div>
+        </div>
+      </div>
     </main>
-</body>
+
+    <script>
+      const previewImg = document.getElementById("mini-project-preview");
+      const projectItems = document.querySelectorAll(".mini-project-item");
+
+      const defaultSrc = previewImg.src;
+
+      projectItems.forEach((item) => {
+        item.addEventListener("mouseenter", () => {
+          const imgSrc = item.getAttribute("data-image");
+          if (!imgSrc) return;
+          previewImg.src = imgSrc;
+        });
+
+        item.addEventListener("mouseleave", () => {
+          previewImg.src = defaultSrc;
+        });
+      });
+    </script>
+  </body>
 </html>

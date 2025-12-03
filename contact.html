@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact – Nikaoni Haswinda Aningtyasgulo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Outfit", "sans-serif"],
+            },
+            colors: {
+              "page-bg": "#111111",
+              "card-base": "#FFF5F5",
+              "block-light": "#FFE4E4",
+              "block-accent": "#FFB7B2",
+              "text-main": "#1A1A1A",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        background-color: #fff5f5;
+        min-height: 100vh;
+      }
+
+      .bento-item {
+        border-radius: 1.5rem;
+        transition: transform 0.3s ease;
+      }
+
+      .bento-item:hover {
+        transform: translateY(-2px);
+      }
+
+      .pill {
+        border-radius: 999px;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+
+      input,
+      textarea {
+        outline: none;
+      }
+    </style>
+  </head>
+
+  <body class="selection:bg-block-accent selection:text-white">
+    <main class="w-full max-w-[1400px] mx-auto p-4 md:p-8 lg:p-12">
+      <header class="flex justify-between items-center mb-10">
+        <h1 class="text-2xl font-bold tracking-tight text-text-main uppercase">
+          Nikaoni Haswinda A
+        </h1>
+
+        <nav
+          class="hidden md:flex gap-8 text-sm font-medium text-text-main/60 uppercase tracking-widest"
+        >
+          <a
+            href="index.html"
+            class="hover:text-text-main transition-colors"
+          >
+            Home
+          </a>
+
+          <a
+            href="projects.html"
+            class="hover:text-text-main transition-colors"
+          >
+            Projects
+          </a>
+
+          <a
+            href="about.html"
+            class="hover:text-text-main transition-colors"
+          >
+            About
+          </a>
+
+          <a
+            href="contact.html"
+            class="text-text-main border-b border-text-main pb-1"
+          >
+            Contact
+          </a>
+        </nav>
+
+        <button class="md:hidden">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-8 h-8"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 9h16.5m-16.5 6.75h16.5"
+            />
+          </svg>
+        </button>
+      </header>
+
+      <section
+        class="bento-item bg-block-light/70 p-8 mb-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center"
+      >
+        <div class="md:col-span-7">
+          <p class="pill bg-block-accent/40 text-text-main/80 inline-block mb-3">
+            Get in touch
+          </p>
+          <h2
+            class="text-3xl md:text-4xl font-bold text-text-main leading-tight mb-4"
+          >
+            Let’s talk about projects, ideas, or learning together.
+          </h2>
+          <p class="text-sm md:text-base text-text-main/75 max-w-xl">
+            Whether you’re interested in my mini projects, looking for someone
+            who enjoys both math and full stack, or just want to ask something
+            related to web development and learning, feel free to reach out.
+          </p>
+        </div>
+
+        <div class="md:col-span-5">
+          <div
+            class="bg-card-base rounded-2xl p-5 flex flex-col gap-3 text-sm text-text-main/80"
+          >
+            <div class="flex justify-between">
+              <span class="font-semibold">Preferred contact</span>
+              <a
+                href="mailto:nikaoni.winda@gmail.com"
+                class="underline underline-offset-4"
+              >
+                Email
+              </a>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-semibold">Best time</span>
+              <span>Afternoon & evening (WIB)</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-semibold">Response style</span>
+              <span>Clear & friendly</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-auto">
+        <article
+          class="bento-item bg-card-base p-6 md:p-8 md:col-span-5 flex flex-col justify-between gap-4"
+        >
+          <div>
+            <h3 class="text-xl md:text-2xl font-semibold text-text-main mb-3">
+              Quick links
+            </h3>
+            <div class="space-y-3 text-sm md:text-base">
+              <a
+                href="mailto:nikaoni.winda@gmail.com"
+                class="flex items-center justify-between bg-block-light/70 rounded-xl px-4 py-3 hover:bg-block-light transition-colors"
+              >
+                <span class="font-medium">Email</span>
+                <span class="text-xs text-text-main/60"
+                  >nikaoni.winda@gmail.com</span
+                >
+              </a>
+
+              <a
+                href="https://www.instagram.com/windaa.gulo/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center justify-between bg-block-light/70 rounded-xl px-4 py-3 hover:bg-block-light transition-colors"
+              >
+                <span class="font-medium">Instagram</span>
+                <span class="text-xs text-text-main/60">@windaa.gulo</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/nikaoni-haswinda-aningtyasgulo-a61035386/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center justify-between bg-block-light/70 rounded-xl px-4 py-3 hover:bg-block-light transition-colors"
+              >
+                <span class="font-medium">LinkedIn</span>
+                <span class="text-xs text-text-main/60"
+                  >Nikaoni Haswinda Aningtyasgulo</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <p class="text-xs md:text-sm text-text-main/60">
+            Please be clear about what you need help with. It makes it easier
+            for me to reply with something actually useful.
+          </p>
+        </article>
+
+        <article
+          class="bento-item bg-block-light/50 p-6 md:p-8 md:col-span-7 flex flex-col gap-5"
+        >
+          <div>
+            <h3 class="text-xl md:text-2xl font-semibold text-text-main mb-2">
+              Send a message
+            </h3>
+          </div>
+
+          <form class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1">
+                <label
+                  for="name"
+                  class="text-xs font-semibold uppercase tracking-wide text-text-main/70"
+                  >Name</label
+                >
+                <input
+                  id="name"
+                  type="text"
+                  class="rounded-xl border border-black/10 bg-card-base px-3 py-2 text-sm text-text-main placeholder:text-text-main/40"
+                  placeholder="Your name"
+                />
+              </div>
+              <div class="flex flex-col gap-1">
+                <label
+                  for="email"
+                  class="text-xs font-semibold uppercase tracking-wide text-text-main/70"
+                  >Email</label
+                >
+                <input
+                  id="email"
+                  type="email"
+                  class="rounded-xl border border-black/10 bg-card-base px-3 py-2 text-sm text-text-main placeholder:text-text-main/40"
+                  placeholder="you@example.com"
+                />
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label
+                for="topic"
+                class="text-xs font-semibold uppercase tracking-wide text-text-main/70"
+                >Topic</label
+              >
+              <input
+                id="topic"
+                type="text"
+                class="rounded-xl border border-black/10 bg-card-base px-3 py-2 text-sm text-text-main placeholder:text-text-main/40"
+                placeholder="Project, collaboration, question, etc."
+              />
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label
+                for="message"
+                class="text-xs font-semibold uppercase tracking-wide text-text-main/70"
+                >Message</label
+              >
+              <textarea
+                id="message"
+                rows="5"
+                class="rounded-xl border border-black/10 bg-card-base px-3 py-2 text-sm text-text-main placeholder:text-text-main/40 resize-none"
+                placeholder="Tell me a bit about what you have in mind."
+              ></textarea>
+            </div>
+
+            <button
+              type="button"
+              class="mt-2 inline-flex items-center justify-center rounded-full bg-text-main text-card-base text-sm font-semibold px-6 py-2 hover:bg-text-main/90 active:scale-[0.98] transition-transform"
+            >
+              Send
+            </button>
+          </form>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

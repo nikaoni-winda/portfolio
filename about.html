@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About – Nikaoni Haswinda Aningtyasgulo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Outfit", "sans-serif"],
+            },
+            colors: {
+              "page-bg": "#111111",
+              "card-base": "#FFF5F5",
+              "block-light": "#FFE4E4",
+              "block-accent": "#FFB7B2",
+              "text-main": "#1A1A1A",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        background-color: #fff5f5;
+        min-height: 100vh;
+      }
+
+      .bento-item {
+        border-radius: 1.5rem;
+        transition: transform 0.3s ease;
+      }
+
+      .bento-item:hover {
+        transform: translateY(-2px);
+      }
+
+      .pill {
+        border-radius: 999px;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+    </style>
+  </head>
+
+  <body class="selection:bg-block-accent selection:text-white">
+    <main class="w-full max-w-[1400px] mx-auto p-4 md:p-8 lg:p-12">
+      <header class="flex justify-between items-center mb-10">
+        <h1 class="text-2xl font-bold tracking-tight text-text-main uppercase">
+          Nikaoni Haswinda A
+        </h1>
+
+        <nav
+          class="hidden md:flex gap-8 text-sm font-medium text-text-main/60 uppercase tracking-widest"
+        >
+          <a href="index.html" class="hover:text-text-main transition-colors">
+            Home
+          </a>
+
+          <a
+            href="projects.html"
+            class="hover:text-text-main transition-colors"
+          >
+            Projects
+          </a>
+
+          <a
+            href="about.html"
+            class="text-text-main border-b border-text-main pb-1"
+          >
+            About
+          </a>
+
+          <a href="contact.html" class="hover:text-text-main transition-colors">
+            Contact
+          </a>
+        </nav>
+
+        <button class="md:hidden">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-8 h-8"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 9h16.5m-16.5 6.75h16.5"
+            />
+          </svg>
+        </button>
+      </header>
+
+      <section
+        class="bento-item bg-block-light/70 p-8 mb-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center"
+      >
+        <div class="md:col-span-7">
+          <p
+            class="pill bg-block-accent/40 text-text-main/80 inline-block mb-3"
+          >
+            About Me
+          </p>
+          <h2
+            class="text-3xl md:text-4xl font-bold text-text-main leading-tight mb-4"
+          >
+            Mathematics student exploring the web, one project at a time.
+          </h2>
+          <p class="text-sm md:text-base text-text-main/75 max-w-xl">
+            I’m a Mathematics student who moved into web development through
+            curiosity. I enjoy understanding how things work under the hood,
+            turning abstract concepts into something visual, interactive, and
+            actually useful for people.
+          </p>
+        </div>
+        <div class="md:col-span-5">
+          <div
+            class="bg-card-base rounded-2xl p-5 flex flex-col gap-3 text-sm text-text-main/80"
+          >
+            <div class="flex justify-between">
+              <span class="font-semibold">Based in</span>
+              <span>Indonesia</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-semibold">Background</span>
+              <span>Mathematics student</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-semibold">Focus</span>
+              <span>Full stack web development</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-auto">
+        <article
+          class="bento-item bg-card-base p-6 md:p-8 md:col-span-7 flex flex-col gap-5"
+        >
+          <div>
+            <h3 class="text-xl md:text-2xl font-semibold text-text-main mb-2">
+              Academic background & experience
+            </h3>
+            <p class="text-sm md:text-base text-text-main/80">
+              I’m currently studying Mathematics, which trained me to think in
+              patterns, break down problems, and stay patient with complexity.
+              Those habits naturally carried over into programming and web
+              development.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm md:text-base text-text-main/80">
+            <div>
+              <h4 class="font-semibold mb-1">Private & group tutoring</h4>
+              <p>
+                I have taught in a tutoring center for elementary, junior high,
+                and senior high school students, mainly in
+                <span class="font-semibold">Mathematics</span>. For younger
+                students (elementary & junior high school students), I also taught
+                <span class="font-semibold">English</span>, helping them with
+                grammar, writing, and basic conversation.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="font-semibold mb-1">What teaching taught me</h4>
+              <ul class="list-disc list-inside space-y-1">
+                <li>Explaining concepts in simple language.</li>
+                <li>Breaking down difficult problems into small steps.</li>
+                <li>Paying attention to where people get stuck.</li>
+                <li>
+                  Being patient when something doesn’t “click” the first time.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="bento-item bg-block-light/50 p-6 md:p-8 md:col-span-5 flex flex-col justify-between gap-4"
+        >
+          <div>
+            <h3 class="text-xl md:text-2xl font-semibold text-text-main mb-3">
+              What I’m working toward
+            </h3>
+            <p class="text-sm md:text-base text-text-main/80 mb-3">
+              Right now I’m building a foundation in frontend development while
+              slowly exploring the backend side. I care about:
+            </p>
+            <ul
+              class="list-disc list-inside text-sm md:text-base text-text-main/80 space-y-1"
+            >
+              <li>Writing clean, readable UI code.</li>
+              <li>Creating effective database and how to run it.</li>
+              <li>Understanding how data moves between frontend & backend.</li>
+              <li>Becoming confident enough to ship real projects.</li>
+            </ul>
+          </div>
+          <div class="text-xs md:text-sm text-text-main/60">
+            Step by step, project by project. No rush, but consistent.
+          </div>
+        </article>
+
+        <article
+          class="bento-item bg-card-base p-6 md:p-8 md:col-span-7 flex flex-col gap-4"
+        >
+          <div class="flex items-center justify-between">
+            <h3 class="text-xl md:text-2xl font-semibold text-text-main">
+              Outside of code
+            </h3>
+            <span class="pill bg-block-light text-text-main/70">
+              Daily life
+            </span>
+          </div>
+          <p class="text-sm md:text-base text-text-main/80">
+            Life isn’t only about screens and semicolons. In my free time, I
+            like doing things that keep my mind calm and my hands busy.
+          </p>
+
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
+            <div class="bg-block-light/70 rounded-xl px-3 py-2">
+              <p class="font-semibold text-text-main text-sm">Reading</p>
+              <p class="text-xs text-text-main/70">
+                Self-improvement & reflective books.
+              </p>
+            </div>
+            <div class="bg-block-light/70 rounded-xl px-3 py-2">
+              <p class="font-semibold text-text-main text-sm">Drawing</p>
+              <p class="text-xs text-text-main/70">
+                Simple sketches and visual ideas.
+              </p>
+            </div>
+            <div class="bg-block-light/70 rounded-xl px-3 py-2">
+              <p class="font-semibold text-text-main text-sm">Painting</p>
+              <p class="text-xs text-text-main/70">
+                Slower, quieter time with colors.
+              </p>
+            </div>
+            <div class="bg-block-light/70 rounded-xl px-3 py-2">
+              <p class="font-semibold text-text-main text-sm">Exercising</p>
+              <p class="text-xs text-text-main/70">
+                Keeping my body active so my brain cooperates.
+              </p>
+            </div>
+            <div class="bg-block-light/70 rounded-xl px-3 py-2">
+              <p class="font-semibold text-text-main text-sm">Cooking</p>
+              <p class="text-xs text-text-main/70">
+                Experimenting in the kitchen (and cleaning the mess after).
+              </p>
+            </div>
+            <div class="bg-block-light/70 rounded-xl px-3 py-2">
+              <p class="font-semibold text-text-main text-sm">
+                Cleaning & organizing
+              </p>
+              <p class="text-xs text-text-main/70">
+                Resetting my space when life feels noisy.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="bento-item bg-[#EDBCBE] p-6 md:p-8 md:col-span-5 flex flex-col justify-between gap-4"
+        >
+          <div>
+            <h3 class="text-xl md:text-2xl font-semibold text-text-main mb-2">
+              How I like to work
+            </h3>
+            <p class="text-sm md:text-base text-text-main/80">
+              I learn best by doing: building small projects, breaking things,
+              then fixing them. I enjoy clear communication, thoughtful
+              feedback, and working with people who are also figuring things out
+              step by step.
+            </p>
+          </div>
+          <div class="text-xs md:text-sm text-text-main/70">
+            If you’re interested in my projects or think I could help with
+            something, feel free to reach out through the contact links on my
+            homepage.
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
